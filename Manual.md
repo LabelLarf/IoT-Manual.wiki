@@ -12,7 +12,7 @@ Intro van de opdracht
 * Adafruit NeoPixel Library
 
 
-
+<br> <br>
 
 ## Stap 1: Tekst van stap 1
  
