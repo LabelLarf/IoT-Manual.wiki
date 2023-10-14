@@ -17,11 +17,11 @@ Intro van de opdracht
  
 Intro wat er gebeurt deze stap.
 
-* Bulletpoints van de stappen binnen de stap.
-* Bulletpoints van de stappen binnen de stap.
-* Bulletpoints van de stappen binnen de stap.
-* Bulletpoints van de stappen binnen de stap.
+* Instaleer de library Adafruit IO Arduino in de Arduino applicatie. Tools -> Manage labraries
+* Zorg er ook voor dat je board de goede board manager heeft en aangesloten is op het goede port, om verbindingsproblemen te voorkomen
+* Sluit daarnaast je ledstrip aan op (van ledstrip naar board): +5V -> 3V3 | DIN -> D5 | GND -> GND
+
 
 (Screenshots)
 
-Bron informatie: ----
+Bron informatie: [https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
