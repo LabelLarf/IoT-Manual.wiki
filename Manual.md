@@ -13,8 +13,6 @@ Intro van de opdracht
 
 
 
-
-
 ## Stap 1: Tekst van stap 1
  
 Intro wat er gebeurt deze stap.
