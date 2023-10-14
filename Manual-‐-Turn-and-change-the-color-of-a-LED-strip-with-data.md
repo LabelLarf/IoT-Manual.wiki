@@ -21,7 +21,7 @@ In deze manual wordt beschreven hoe je doormiddel van inkomende data (nummers/pe
  
 Voordat je kan beginnen is het belangrijk dat je de Library hebt geinstaleerd van Adafruit IO in jouw Arduino applicatie op je computer. Daarnaast zorg je ervoor de je board goed is aangesloten en je LEDstrip gekoppeld is aan je board.
 
-* Instaleer de library Adafruit IO Arduino in de Arduino applicatie. Tools -> Manage libraries
+* Installeer de library Adafruit IO Arduino in de Arduino applicatie. Tools -> Manage libraries
 * Zorg er ook voor dat je board de goede board manager heeft en aangesloten is op het goede port, om verbindingsproblemen te voorkomen. Dit is board: NodeMCU 1.0 en port: dev/cu.SLAB/USB.to.UART voor mac.
 * Sluit daarnaast je ledstrip aan op (van ledstrip naar board): +5V -> 3V3 | DIN -> D5 | GND -> GND
 
@@ -136,50 +136,8 @@ Ik liep niet tegen errors aan die door code of door de hardware veroorzaakt werd
 
 Uiteindelijk heb ik chat GPT nog gevraagd voor een oplossing waarbij hij mij deze code gaf:
 
-> #include <Adafruit_NeoPixel.h>
+(screenshot)
 
-#define LED_PIN 6        // Define the pin where your LED strip is connected
-#define LED_COUNT 10     // Define the number of LEDs in your strip
-
-Adafruit_NeoPixel strip = Adafruit_NeoPixel(LED_COUNT, LED_PIN, NEO_GRB + NEO_KHZ800);
-
-void setup() {
-  strip.begin();
-  strip.show();  // Initialize all pixels to 'off'
-  Serial.begin(9600);
-}
-
-void loop() {
-  if (Serial.available() > 0) {
-    char receivedChar = Serial.read();  // Read a character from the serial monitor
-    changeColor(receivedChar);
-  }
-}
-
-void changeColor(char color) {
-  int red, green, blue;
-  
-  // Determine the RGB values based on the received character
-  if (color == 'R') {
-    red = 255;
-    green = 0;
-    blue = 0;
-  } else if (color == 'G') {
-    red = 0;
-    green = 255;
-    blue = 0;
-  } else if (color == 'B') {
-    red = 0;
-    green = 0;
-    blue = 255;
-  }
-  
-  // Set the LED strip color
-  for (int i = 0; i < strip.numPixels(); i++) {
-    strip.setPixelColor(i, strip.Color(red, green, blue));
-  }
-  strip.show();  // Update the LED strip
-}
 
 Hoewel dit aardige overzichtelijke code was, wist ik helaas niet hoe ik deze kon combineren met de code die bij de colorpicker en slider hoorden.
 
