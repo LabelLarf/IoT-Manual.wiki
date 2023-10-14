@@ -140,8 +140,9 @@ Ik liep niet tegen errors aan die door code of door de hardware veroorzaakt werd
 
 Uiteindelijk heb ik chat GPT nog gevraagd voor een oplossing waarbij hij mij deze code gaf:
 
-(screenshot)
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last.png" width="300" align="top">
 
+<br> <br>
 
 Hoewel dit aardige overzichtelijke code was, wist ik helaas niet hoe ik deze kon combineren met de code die bij de colorpicker en slider hoorden.
 
