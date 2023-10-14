@@ -42,7 +42,7 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 Nu ga je een account aanmaken via adafruit.com, zodat je je ledstrip kunt gaan aansturen.
 
 * Ga naar [adafruit.com](https://io.adafruit.com/) en maak een gratis account aan.
-* Als deze is aangemaakt ga je naar https://io.adafruit.com/overview (Dit was voor mij niet duidelijk, als het niet te vinden is, ga in google en zoek Adafruit overview. Dan kom je op de goede pagina terecht.)
+* Als deze is aangemaakt ga je naar https://io.adafruit.com/jouw username/overview. Vergeet niet om jouw eigen username in de link in te vullen! (Dit was voor mij niet duidelijk, als het niet te vinden is, ga in google en zoek Adafruit overview. Dan kom je op de goede pagina terecht.)
 
 
 (Screenshots)
