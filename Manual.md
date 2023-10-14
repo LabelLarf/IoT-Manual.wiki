@@ -1,6 +1,6 @@
 Intro van de opdracht
 
-##Benodigdheden:
+## Benodigdheden:
 **Hardware:**
 * LEDstrip
 * USB kabel
