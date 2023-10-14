@@ -11,7 +11,7 @@ Intro van de opdracht
 * Arduino IDE
 * Adafruit NeoPixel Library
 
-<br>
+
 
 
 ## Stap 1: Tekst van stap 1
@@ -25,10 +25,10 @@ Intro wat er gebeurt deze stap.
 
 (Screenshots)
 
-Bron informatie: [https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
-<br>
+
 
 
 
@@ -42,4 +42,25 @@ Intro wat er gebeurt deze stap.
 
 (Screenshots)
 
-Bron informatie: [https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+
+
+
+
+
+## Stap 3: Tekst van stap 3
+ 
+Intro wat er gebeurt deze stap.
+
+* Klik op de pagina de gele sleutel aan en kopieer je username en key.
+* Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op.
+* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
+* Kies uit de lijst de colorpicker en maak een nieuwe feed aan die je 'Color' noemt.
+* Sla dit op en selecteer de Color feed en klik op Next Step.
+* Geef het block een leuke optionele titel en creeer het blok.
+* Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
+
+
+(Screenshots)
+
+Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
