@@ -44,8 +44,10 @@ Nu ga je een account aanmaken via adafruit.com, zodat je je ledstrip kunt gaan a
 * Ga naar [adafruit.com](https://io.adafruit.com/) en maak een gratis account aan.
 * Als deze is aangemaakt ga je naar https://io.adafruit.com/jouw-username/overview. Vergeet niet om jouw eigen username in de link in te vullen! (Dit was voor mij niet duidelijk, als het niet te vinden is, ga in google en zoek Adafruit overview. Dan kom je op de goede pagina terecht.)
 
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/3.png" width="300" align="top">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/4.png" width="300" align="top">
 
-(Screenshots)
+<br> <br>
 
 Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
