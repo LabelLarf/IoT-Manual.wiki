@@ -130,6 +130,19 @@ Bron informatie: Ik kon op internet geen geschikte oplossing vinden om via adafr
 
 <br> <br>
 
-## Coclusie en ERRORS waar ik tegenaan liep.
+## Conclusie en ERRORS waar ik tegenaan liep.
  
-Nu je via de adafruit website de kleur kan veranderen van de website, ga je nu de slider koppelen met de colorpicker, om te simuleren welke kleuren de ledstrip moet hebben als er bepaalde data binnen komt. Hier liep ik tegen een paar problemen aan. 
+Ik liep niet tegen errors aan die door code of door de hardware veroorzaakt werden, maar meer tegen een denk probleem. Het lukte mij niet om de colorpicker te koppelen met de slider op de Adafruit website. Ook kon ik op het internet geen geschikte informatie vinden om hier omheen te werken. Ik had zelfs andere bronnen opgezocht om dit zonder adafruit te doen, maar deze waren erg technisch, waar ik niet zo'n verstand van heb.
+
+Uiteindelijk heb ik chat GPT nog gevraagd voor een oplossing. ---------------
+
+
+
+
+<br> <br>
+
+## Bronnen:
+ 
+Een lijstje van bronnen die ik gebruikt heb:
+
+* [https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
