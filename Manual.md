@@ -11,7 +11,7 @@ Intro van de opdracht
 * Arduino IDE
 * Adafruit NeoPixel Library
 
-
+<br>
 
 
 ## Stap 1: Tekst van stap 1
@@ -28,7 +28,7 @@ Intro wat er gebeurt deze stap.
 Bron informatie: [https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
-
+<br>
 
 
 
