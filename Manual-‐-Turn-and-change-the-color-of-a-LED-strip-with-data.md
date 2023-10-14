@@ -25,7 +25,7 @@ Voordat je kan beginnen is het belangrijk dat je de Library hebt geinstaleerd va
 * Zorg er ook voor dat je board de goede board manager heeft en aangesloten is op het goede port, om verbindingsproblemen te voorkomen. Dit is board: NodeMCU 1.0 en port: dev/cu.SLAB/USB.to.UART voor mac.
 * Sluit daarnaast je ledstrip aan op (van ledstrip naar board): +5V -> 3V3 | DIN -> D5 | GND -> GND
 
-![The library Adafruit IO](https://github.com/LabelLarf/IoT-Manual/blob/main/1.png)
+![The library Adafruit IO](https://github.com/LabelLarf/IoT-Manual/blob/main/1.png) ![The library Adafruit IO](https://github.com/LabelLarf/IoT-Manual/blob/main/1.png) ![The library Adafruit IO](https://github.com/LabelLarf/IoT-Manual/blob/main/1.png)
 
 
 (Screenshots)
