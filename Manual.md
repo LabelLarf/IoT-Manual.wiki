@@ -30,7 +30,7 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 
 
 
-
+<br> <br>
 
 ## Stap 2: Tekst van stap 2
  
@@ -45,7 +45,7 @@ Intro wat er gebeurt deze stap.
 Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
-
+<br> <br>
 
 ## Stap 3: Tekst van stap 3
  
