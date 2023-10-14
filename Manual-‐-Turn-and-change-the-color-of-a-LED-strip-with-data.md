@@ -39,7 +39,7 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
  
 Nu ga je een account aanmaken via adafruit.com, zodat je je ledstrip kunt gaan aansturen.
 
-* Ga naar https://io.adafruit.com/ en maak een gratis account aan.
+* Ga naar [adafruit.com](https://io.adafruit.com/) en maak een gratis account aan.
 * Als deze is aangemaakt ga je naar https://io.adafruit.com/overview (Dit was voor mij niet duidelijk, als het niet te vinden is, ga in google en zoek Adafruit overview. Dan kom je op de goede pagina terecht.)
 
 
@@ -62,7 +62,7 @@ Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw dat
 * Geef het block een leuke optionele titel en creeer het blok.
 * Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
 
-* Maak nogmaals een nieuw blok aan, maar deze keer voor de slider. Kies hier welke data (getalen/percentages) je wilt gebruiken en maak het blok aan.
+* Maak nogmaals een nieuw blok aan, maar deze keer voor de slider. Kies hier welke data (getalen/percentages) je wilt gebruiken en maak het blok aan. Die van mij zorgde ik dat mijn stappen 33,33 % waren, zodat ik uiteindelijk 3 states zou hebben voor mijn LEDstrip.
 
 
 (Screenshots)
@@ -94,7 +94,7 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 ## Stap 5: Ledstrip kleur veranderen met colorpicker.
  
-Intro wat er gebeurt deze stap.
+Nu de board succesvol gekoppeld is met je computer, gaan we checken of deze ook succesvol gekoppeld is en gaan we de ledstrip kleur veranderen.
 
 * Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. (Zorg ervoor dat je de juiste board en port geselecteerd hebt.)
 * Als deze helemaal geupload is, ga je naar je serial monitor (rechts bovenin) en zet je deze op 115200 baud (Dit kan je in de dropdown links selecteren).
@@ -103,3 +103,33 @@ Intro wat er gebeurt deze stap.
 (Screenshots)
 
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+
+
+
+<br> <br>
+
+## Stap 6: LEDstrip kleur veranderen in combinatie met de slider.
+ 
+Nu je via de adafruit website de kleur kan veranderen van de website, ga je nu de slider koppelen met de colorpicker, om te simuleren welke kleuren de ledstrip moet hebben als er bepaalde data binnen komt. Hier liep ik tegen een paar problemen aan. 
+
+**Hoe ik de stappen zou verwachten:**
+
+* Aangezien je de slider al hebt toegevoegd, gaan wij checken of de data die binnen komt ook echt in de board terecht komt. Dit check je in de serial monitor.
+* Nu ga je in adafruit voor iedere keer dat de slider veranderd van positie de kleur aanpassen in de colorpicker.
+* Als eindresultaat heb je nu iedere keer als data veranderd, doormiddel van de slider, een andere kleur in je LEDstrip.
+
+**Hoe het bij mij ging:**
+* Iedere keer dat ik de slider veranderde in de 3 posities die ik ingesteld had, resette de colorpicker zich en kon ik hier niet verschillende kleuren in instellen.
+* Wel kreeg ik de data (percentages) in de serial monitor te zien, iedere keer als ik dit aanpaste. 
+
+(Screenshots)
+
+Bron informatie: Ik kon op internet geen geschikte oplossing vinden om via adafruit dit probleem op te lossen, dus probeerde ik dit zelf te doen.
+
+
+
+<br> <br>
+
+## Coclusie en ERRORS waar ik tegenaan liep.
+ 
+Nu je via de adafruit website de kleur kan veranderen van de website, ga je nu de slider koppelen met de colorpicker, om te simuleren welke kleuren de ledstrip moet hebben als er bepaalde data binnen komt. Hier liep ik tegen een paar problemen aan. 
