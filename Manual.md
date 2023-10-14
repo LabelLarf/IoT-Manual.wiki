@@ -1,13 +1,11 @@
 Intro van de opdracht
 
 ### Benodigdheden:
-####Hardware:
+**Hardware:**
 * LEDstrip
 * USB kabel
 * ESP8266
 
-
-
-####Software:
+**Software:**
 * Arduino IDE
 * Adafruit NeoPixel Library
