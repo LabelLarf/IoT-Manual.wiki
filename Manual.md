@@ -10,3 +10,18 @@ Intro van de opdracht
 **Software:**
 * Arduino IDE
 * Adafruit NeoPixel Library
+
+
+
+## Stap 1: Tekst van stap 1
+ 
+Intro wat er gebeurt deze stap.
+
+* Bulletpoints van de stappen binnen de stap.
+* Bulletpoints van de stappen binnen de stap.
+* Bulletpoints van de stappen binnen de stap.
+* Bulletpoints van de stappen binnen de stap.
+
+(Screenshots)
+
+Bron informatie: ----
