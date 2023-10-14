@@ -81,3 +81,21 @@ Intro wat er gebeurt deze stap.
 (Screenshots)
 
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+
+
+
+
+<br> <br>
+
+## Stap 5: Tekst van stap 5
+ 
+Intro wat er gebeurt deze stap.
+
+* Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. 
+* Als deze helemaal geupload is, ga je naar je serial monitor (rechts bovenin) en zet je deze op 115200 baud (Dit kan je in de dropdown links selecteren).
+* Als alles goed verlopen is verspringt de ledstrip naar de kleur die je gekozen had op de Adafruit.IO wesite.
+* Wil je de kleur nog een keer aanpassen? Ga dan terug naar asafruit.IO website -> Dashboard -> naar de colorpicker en verander de kleur. Vergeet deze niet op te slaan!
+
+(Screenshots)
+
+Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
