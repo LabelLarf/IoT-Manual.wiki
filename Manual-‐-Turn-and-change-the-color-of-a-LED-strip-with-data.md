@@ -1,5 +1,8 @@
 Intro van de opdracht
 
+In deze manual wordt beschreven hoe je doormiddel van inkomende data (nummers/percentages) jouw ledstrip kleur kan aanpassen. Dit ga je doen met hulp van Adafruit IO.
+
+
 ## Benodigdheden:
 **Hardware:**
 * LEDstrip
