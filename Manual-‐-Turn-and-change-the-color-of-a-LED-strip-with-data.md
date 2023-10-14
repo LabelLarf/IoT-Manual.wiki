@@ -17,12 +17,12 @@ In deze manual wordt beschreven hoe je doormiddel van inkomende data (nummers/pe
 
 <br> <br>
 
-## Stap 1: Tekst van stap 1
+## Stap 1: ESP8266 board aansluiten en libraries installeren
  
-Intro wat er gebeurt deze stap.
+Voordat je kan beginnen is het belangrijk dat je de Library hebt geinstaleerd van Adafruit IO in jouw Arduino applicatie op je computer. Daarnaast zorg je ervoor de je board goed is aangesloten en je LEDstrip gekoppeld is aan je board.
 
-* Instaleer de library Adafruit IO Arduino in de Arduino applicatie. Tools -> Manage labraries
-* Zorg er ook voor dat je board de goede board manager heeft en aangesloten is op het goede port, om verbindingsproblemen te voorkomen
+* Instaleer de library Adafruit IO Arduino in de Arduino applicatie. Tools -> Manage libraries
+* Zorg er ook voor dat je board de goede board manager heeft en aangesloten is op het goede port, om verbindingsproblemen te voorkomen. Dit is board: NodeMCU 1.0 en port: dev/cu.SLAB/USB.to.UART voor mac.
 * Sluit daarnaast je ledstrip aan op (van ledstrip naar board): +5V -> 3V3 | DIN -> D5 | GND -> GND
 
 
@@ -35,9 +35,9 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 
 <br> <br>
 
-## Stap 2: Tekst van stap 2
+## Stap 2: Adafruit account aanmaken
  
-Intro wat er gebeurt deze stap.
+Nu ga je een account aanmaken via adafruit.com, zodat je je ledstrip kunt gaan aansturen.
 
 * Ga naar https://io.adafruit.com/ en maak een gratis account aan.
 * Als deze is aangemaakt ga je naar https://io.adafruit.com/overview (Dit was voor mij niet duidelijk, als het niet te vinden is, ga in google en zoek Adafruit overview. Dan kom je op de goede pagina terecht.)
@@ -50,9 +50,9 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 
 <br> <br>
 
-## Stap 3: Tekst van stap 3
+## Stap 3: Dashboard en de colorpicker + slider blocks aanmaken.
  
-Intro wat er gebeurt deze stap.
+Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. Naast de colorpicker maak je ook een slider aan, om te simuleren dat je inkomende data krijgt.
 
 * Klik op de pagina de gele sleutel aan en kopieer je username en key.
 * Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op.
@@ -61,6 +61,8 @@ Intro wat er gebeurt deze stap.
 * Sla dit op en selecteer de Color feed en klik op Next Step.
 * Geef het block een leuke optionele titel en creeer het blok.
 * Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
+
+* Maak nogmaals een nieuw blok aan, maar deze keer voor de slider. Kies hier welke data (getalen/percentages) je wilt gebruiken en maak het blok aan.
 
 
 (Screenshots)
@@ -71,9 +73,9 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 <br> <br>
 
-## Stap 4: Tekst van stap 4
+## Stap 4: Adafruit dashboard koppelen met de ESP board en Ledstrip
  
-Intro wat er gebeurt deze stap.
+Nu het dashboard klaar staat met de goede blocks, gaan we het dashboard koppelen met de ESP board en de ledstrip. 
 
 * Ga in Arduino naar File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel en maak een nieuw example aan.
 * Ga in de Arduino naar het tabje in de example naar ‘config.h’en plak je Adafruit IO username en Key erin bij IO_USERNAME en IO_KEY.
@@ -90,14 +92,13 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 <br> <br>
 
-## Stap 5: Tekst van stap 5
+## Stap 5: Ledstrip kleur veranderen met colorpicker.
  
 Intro wat er gebeurt deze stap.
 
-* Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. 
+* Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. (Zorg ervoor dat je de juiste board en port geselecteerd hebt.)
 * Als deze helemaal geupload is, ga je naar je serial monitor (rechts bovenin) en zet je deze op 115200 baud (Dit kan je in de dropdown links selecteren).
 * Als alles goed verlopen is verspringt de ledstrip naar de kleur die je gekozen had op de Adafruit.IO wesite.
-* Wil je de kleur nog een keer aanpassen? Ga dan terug naar asafruit.IO website -> Dashboard -> naar de colorpicker en verander de kleur. Vergeet deze niet op te slaan!
 
 (Screenshots)
 
