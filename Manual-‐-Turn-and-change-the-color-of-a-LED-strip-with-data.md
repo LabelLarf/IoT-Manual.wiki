@@ -28,7 +28,7 @@ Voordat je kan beginnen is het belangrijk dat je de Library hebt geinstaleerd va
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/1.png" width="300" align="top">
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/2.png" width="300" align="top">
 
-<br>
+<br> <br>
 
 Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
