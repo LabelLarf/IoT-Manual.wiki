@@ -47,7 +47,6 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 
 
 
-
 ## Stap 3: Tekst van stap 3
  
 Intro wat er gebeurt deze stap.
