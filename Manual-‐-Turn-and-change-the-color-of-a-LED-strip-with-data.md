@@ -77,7 +77,47 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 <br> <br>
 
-## Stap 4: Adafruit dashboard koppelen met de ESP board en Ledstrip
+## Stap 3: Dashboard en de colorpicker
+ 
+Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. Naast de colorpicker maak je ook een slider aan, om te simuleren dat je inkomende data krijgt.
+
+* Klik op de pagina de gele sleutel aan en kopieer je username en key.
+* Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op.
+* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
+* Kies uit de lijst de colorpicker en maak een nieuwe feed aan die je 'Color' noemt.
+* Sla dit op en selecteer de Color feed en klik op Next Step.
+* Geef het block een leuke optionele titel en creeer het blok.
+* Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
+
+
+(Screenshots)
+
+Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+
+
+<br> <br>
+
+## Stap 4: Slider block + Line gauge block aanmaken.
+ 
+Nu we de colorpicker hebben aangemaakt, maken we nog 2 blokken aan in het dashboard. Dit zijn de slider block, om de data (percentages) aan te sturen en een line gauge block. De line gauge is niet verplicht om te gebruiken, maar paste perfect voor mijn project om beter visueel te zien hoe hoog/laag dit percentage eigenlijk is in het dashboard.
+
+* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
+* Kies uit de lijst de slider en ga naar next step.
+* Selecteer de Color feed en klik nogmaals op Next Step.
+* Geef het block een leuke optionele titel en kies hoe groot jij de stappen wilt laten zijn. Ik koos voor 33,33, aangezien ik 3 verschillende states (slecht, middel, goed) wil laten zien. Maak vervolgens het blok aan.
+
+* Maak nogmaals een nieuw blok aan, maar deze keer voor de line gauge als je deze wilt gebruiken. Kies ook hier welke data (getalen/percentages) je wilt gebruiken. Ik koos ook 3 kleuren voor mijn states, zodat ik visueel in het dashboard snel kon zien welke kleur mijn ledstrip zou moeten worden als hij een bepaald percentage zou hebben.
+
+
+(Screenshots)
+
+Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+
+
+
+<br> <br>
+
+## Stap 5: Adafruit dashboard koppelen met de ESP board en Ledstrip
  
 Nu het dashboard klaar staat met de goede blocks, gaan we het dashboard koppelen met de ESP board en de ledstrip. 
 
@@ -96,7 +136,7 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 <br> <br>
 
-## Stap 5: Ledstrip kleur veranderen met colorpicker.
+## Stap 6: Ledstrip kleur veranderen met colorpicker.
  
 Nu de board succesvol gekoppeld is met je computer, gaan we checken of deze ook succesvol gekoppeld is en gaan we de ledstrip kleur veranderen.
 
@@ -112,7 +152,7 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 <br> <br>
 
-## Stap 6: LEDstrip kleur veranderen in combinatie met de slider.
+## Stap 7: LEDstrip kleur veranderen in combinatie met de slider.
  
 Nu je via de adafruit website de kleur kan veranderen van de website, ga je nu de slider koppelen met de colorpicker, om te simuleren welke kleuren de ledstrip moet hebben als er bepaalde data binnen komt. Hier liep ik tegen een paar problemen aan. 
 
