@@ -58,23 +58,24 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
  
 Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. 
 
-* Klik op de pagina de gele sleutel aan en kopieer je username en key en bewaar deze ergens voor later (in je notities bevoorbeeld). 
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/5.jpg" width="300">
+* Klik op de pagina de gele sleutel aan en kopieer je username en key en bewaar deze ergens voor later (in je notities bevoorbeeld). <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/5.jpg" width="300" align="left">
 <br> <br>
-* Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op. <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/6.jpg" width="300">
+* Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/6.jpg" width="300" align="left">
 <br> <br>
-* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300">
+* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje) <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300" align="left">
 <br> <br>
 * Kies uit de lijst de colorpicker en maak een nieuwe feed aan die je 'Color' noemt.
-* Sla dit op en selecteer de Color feed en klik op Next Step.
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/8.jpg" width="300">
+* Sla dit op en selecteer de Color feed en klik op Next Step. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/8.jpg" width="300" align="left">
 <br> <br>
-* Geef het block een leuke optionele titel en creeer het blok.
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/9.png" width="300">
+* Geef het block een leuke optionele titel en creeer het blok. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/9.png" width="300" align="left">
 <br> <br>
-* Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/10.png" width="300">
+* Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/10.png" width="300" align="left">
 
 <br> <br>
 
