@@ -1,12 +1,12 @@
-Intro van de opdracht
+Intro to the assignment
 
-In deze manual wordt beschreven hoe je doormiddel van inkomende data (nummers/percentages) jouw ledstrip kleur kan aanpassen. Dit ga je doen met hulp van Adafruit IO.
+This manual describes how you can adjust your LED strip color through incoming data (numbers/percentages). You are going to do this with the help of Adafruit IO.
 
 
-## Benodigdheden:
+## Supplies:
 **Hardware:**
-* LEDstrip
-* USB kabel
+* LED strip
+* USB cable
 * ESP8266
 
 
@@ -19,37 +19,37 @@ In deze manual wordt beschreven hoe je doormiddel van inkomende data (nummers/pe
 
 ## Stap 1: ESP8266 board aansluiten en libraries installeren
  
-Voordat je kan beginnen is het belangrijk dat je de Library hebt geinstaleerd van Adafruit IO in jouw Arduino applicatie op je computer. Daarnaast zorg je ervoor de je board goed is aangesloten en je LEDstrip gekoppeld is aan je board.
+Before you can begin, it is important that you have installed the Library from Adafruit IO into your Arduino application on your computer. In addition, make sure your board is properly connected and your LED strip is linked to your board.
 
-* Installeer de library Adafruit IO Arduino in de Arduino applicatie. Tools -> Manage libraries
-* Zorg er ook voor dat je board de goede board manager heeft en aangesloten is op het goede port, om verbindingsproblemen te voorkomen. Dit is board: NodeMCU 1.0 en port: dev/cu.SLAB/USB.to.UART voor mac.
-* Sluit daarnaast je ledstrip aan op (van ledstrip naar board): +5V -> 3V3 | DIN -> D5 | GND -> GND
+* Install the library Adafruit IO Arduino in the Arduino application. Tools -> Manage libraries
+* Also make sure your board has the right board manager and is connected to the right port, to avoid connection problems. This is board: NodeMCU 1.0 and port: dev/cu.SLAB/USB.to.UART for mac.
+* In addition, connect your led strip to (from led strip to board): +5V -> 3V3 | DIN -> D5 | GND -> GND
 
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/1.jpg" width="300" align="top">
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/2.jpg" width="300" align="top">
 
 <br> <br>
 
-Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information:[See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 
 
 <br> 
 
-## Stap 2: Adafruit account aanmaken
+## Step 2: Create Adafruit account
  
-Nu ga je een account aanmaken via adafruit.com, zodat je je ledstrip kunt gaan aansturen.
+Now you are going to create an account through adafruit.com so you can start controlling your LED strip.
 
-* Ga naar [adafruit.com](https://io.adafruit.com/) en maak een gratis account aan.
-* Als deze is aangemaakt ga je naar https://io.adafruit.com/jouw-username/overview. Vergeet niet om jouw eigen username in de link in te vullen! (Dit was voor mij niet duidelijk, als het niet te vinden is, ga in google en zoek Adafruit overview. Dan kom je op de goede pagina terecht.)
+* Go to [adafruit.com](https://io.adafruit.com/) and create a free account.
+* Once it is created go to https://io.adafruit.com/jouw-username/overview. Don't forget to enter your own username in the link! (This was not clear to me, if it can't be found, go into google and search Adafruit overview. That will take you to the right page).
 
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/3.png" width="300" align="top">
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/4.png" width="300" align="top">
 
 <br> <br>
 
-Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information:[See here] (https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 <br> <br>
