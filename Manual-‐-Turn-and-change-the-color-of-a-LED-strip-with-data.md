@@ -146,6 +146,7 @@ Nu de board succesvol gekoppeld is met je computer, gaan we checken of deze ook 
 <br> <br>
 * Als alles goed verlopen is verspringt de ledstrip naar de kleur die je gekozen had op de Adafruit.IO wesite.
 
+<br> <br>
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
@@ -158,15 +159,22 @@ Nu je via de adafruit website de kleur kan veranderen van de website, ga je nu d
 
 **Hoe ik de stappen zou verwachten:**
 
-* Aangezien je de slider al hebt toegevoegd, gaan wij checken of de data die binnen komt ook echt in de board terecht komt. Dit check je in de serial monitor.
+* Aangezien je de slider al hebt toegevoegd, gaan wij checken of de data die binnen komt ook echt in de board terecht komt. Dit check je in de serial monitor en de slider van positie te veranderen. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/19.png" width="300">
+<br> <br>
+
 * Nu ga je in adafruit voor iedere keer dat de slider veranderd van positie de kleur aanpassen in de colorpicker.
 * Als eindresultaat heb je nu iedere keer als data veranderd, doormiddel van de slider, een andere kleur in je LEDstrip.
 
-**Hoe het bij mij ging:**
-* Iedere keer dat ik de slider veranderde in de 3 posities die ik ingesteld had, resette de colorpicker zich en kon ik hier niet verschillende kleuren in instellen.
-* Wel kreeg ik de data (percentages) in de serial monitor te zien, iedere keer als ik dit aanpaste. 
 
-(Screenshots)
+**Hoe het bij mij ging:**
+* Iedere keer dat ik de slider veranderde in de 3 posities die ik ingesteld had, resette de colorpicker zich en kon ik hier niet verschillende kleuren in instellen. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last-2.png" width="300">
+<br> <br>
+* Wel kreeg ik de data (percentages) in de serial monitor te zien, iedere keer als ik dit aanpaste. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/19.png" width="300">
+<br> <br>
+
 
 Bron informatie: Ik kon op internet geen geschikte oplossing vinden om via adafruit dit probleem op te lossen, dus probeerde ik dit zelf te doen.
 
