@@ -56,9 +56,9 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 
 ## Stap 3: Dashboard en de colorpicker
  
-Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. Naast de colorpicker maak je ook een slider aan, om te simuleren dat je inkomende data krijgt.
+Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. 
 
-* Klik op de pagina de gele sleutel aan en kopieer je username en key.
+* Klik op de pagina de gele sleutel aan en kopieer je username en key en bewaar deze ergens voor later (in je notities bevoorbeeld). 
 * Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op.
 * Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
 * Kies uit de lijst de colorpicker en maak een nieuwe feed aan die je 'Color' noemt.
@@ -67,7 +67,14 @@ Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw dat
 * Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
 
 
-(Screenshots)
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/5.jpg" width="300" align="top">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/6.jpg" width="300" align="top">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300" align="top">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/8.jpg" width="300" align="top">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/9.png" width="300" align="top">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/10.png" width="300" align="top">
+
+<br> <br>
 
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
