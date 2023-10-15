@@ -54,29 +54,6 @@ Bron informatie:[Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_
 
 <br> <br>
 
-## Stap 3: Dashboard en de colorpicker + slider blocks aanmaken.
- 
-Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. Naast de colorpicker maak je ook een slider aan, om te simuleren dat je inkomende data krijgt.
-
-* Klik op de pagina de gele sleutel aan en kopieer je username en key.
-* Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op.
-* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
-* Kies uit de lijst de colorpicker en maak een nieuwe feed aan die je 'Color' noemt.
-* Sla dit op en selecteer de Color feed en klik op Next Step.
-* Geef het block een leuke optionele titel en creeer het blok.
-* Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op.
-
-* Maak nogmaals een nieuw blok aan, maar deze keer voor de slider. Kies hier welke data (getalen/percentages) je wilt gebruiken en maak het blok aan. Die van mij zorgde ik dat mijn stappen 33,33 % waren, zodat ik uiteindelijk 3 states zou hebben voor mijn LEDstrip.
-
-
-(Screenshots)
-
-Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
-
-
-
-<br> <br>
-
 ## Stap 3: Dashboard en de colorpicker
  
 Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. Naast de colorpicker maak je ook een slider aan, om te simuleren dat je inkomende data krijgt.
