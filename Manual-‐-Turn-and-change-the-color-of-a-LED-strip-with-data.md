@@ -136,13 +136,15 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
 
 ## Stap 6: Ledstrip kleur veranderen met colorpicker.
  
-Nu de board succesvol gekoppeld is met je computer, gaan we checken of deze ook succesvol gekoppeld is en gaan we de ledstrip kleur veranderen.
+Nu de board succesvol gekoppeld is met je computer, gaan we checken of deze ook succesvol gekoppeld is en gaan we de ledstrip kleur veranderen. 
 
-* Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. (Zorg ervoor dat je de juiste board en port geselecteerd hebt.)
-* Als deze helemaal geupload is, ga je naar je serial monitor (rechts bovenin) en zet je deze op 115200 baud (Dit kan je in de dropdown links selecteren).
+* Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. (Zorg ervoor dat je de juiste board en port geselecteerd hebt.) <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/17.jpg" width="300">
+<br> <br>
+* Als deze helemaal geupload is, ga je naar je serial monitor (rechts bovenin) en zet je deze op 115200 baud (Dit kan je in de dropdown links selecteren). <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/18.jpg" width="300">
+<br> <br>
 * Als alles goed verlopen is verspringt de ledstrip naar de kleur die je gekozen had op de Adafruit.IO wesite.
-
-(Screenshots)
 
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
