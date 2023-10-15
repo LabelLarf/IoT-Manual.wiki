@@ -153,56 +153,56 @@ Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p
 
 <br> <br>
 
-## Stap 7: LEDstrip kleur veranderen in combinatie met de slider.
+## Step 7: LED strip color change in conjunction with the slider.
  
-Nu je via de adafruit website de kleur kan veranderen van de website, ga je nu de slider koppelen met de colorpicker, om te simuleren welke kleuren de ledstrip moet hebben als er bepaalde data binnen komt. Hier liep ik tegen een paar problemen aan. 
+Now that you can change the color of the website through the adafruit website, now you're going to pair the slider with the colorpicker, to simulate what colors the LED strip should be when certain data comes in. This is where I ran into a few problems. 
 
-**Hoe ik de stappen zou verwachten:**
+**How I would expect the steps:**
 
-* Aangezien je de slider al hebt toegevoegd, gaan wij checken of de data die binnen komt ook echt in de board terecht komt. Dit check je in de serial monitor en de slider van positie te veranderen. <br>
+* Since you have already added the slider, we are going to check that the data coming in is actually going into the board. You check this in the serial monitor and change the position of the slider. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/19.png" width="300">
 <br> <br>
 
-* Nu ga je in adafruit voor iedere keer dat de slider veranderd van positie de kleur aanpassen in de colorpicker.
-* Als eindresultaat heb je nu iedere keer als data veranderd, doormiddel van de slider, een andere kleur in je LEDstrip.
+* Now in adafruit you adjust the color in the color picker every time the slider changes position.
+* The end result is that every time data changes through the slider, you will have a different color in your LED strip.
 
 
-**Hoe het bij mij ging:**
-* Iedere keer dat ik de slider veranderde in de 3 posities die ik ingesteld had, resette de colorpicker zich en kon ik hier niet verschillende kleuren in instellen. <br>
+**How it went for me:**
+* Every time I changed the slider to the 3 positions I had set, the colorpicker reset itself and I could not set different colors in here. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last-2.png" width="300">
 <br> <br>
-* Wel kreeg ik de data (percentages) in de serial monitor te zien, iedere keer als ik dit aanpaste. <br>
+* I did get to see the data (percentages) in the serial monitor every time I adjusted this. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/19.png" width="300">
 <br> <br>
 
 
-Bron informatie: Ik kon op internet geen geschikte oplossing vinden om via adafruit dit probleem op te lossen, dus probeerde ik dit zelf te doen.
+Source information: I could not find a suitable solution on the Internet to solve this problem via adafruit, so I tried to do it myself.
 
 
 
 <br> <br>
 
-## Conclusie en ERRORS waar ik tegenaan liep.
+## Conclusion and ERRORS I ran into.
  
-Ik liep niet tegen errors aan die door code of door de hardware veroorzaakt werden, maar meer tegen een denk probleem. Het lukte mij niet om de colorpicker te koppelen met de slider op de Adafruit website. <br>
+I didn't run into errors caused by code or hardware, but more of a thinking problem. I did not manage to link the colorpicker with the slider on the Adafruit website. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last-2.png" width="300">
 <br> <br>
 
-Ook kon ik op het internet geen geschikte informatie vinden om hier omheen te werken. Ik had zelfs andere bronnen opgezocht om dit zonder adafruit te doen, maar deze waren erg technisch, waar ik niet zo'n verstand van heb.
+Also, I could not find any suitable information on the internet to work around this. I had even looked up other sources to do this without adafruit, but these were very technical, which I don't know much about.
 
-Uiteindelijk heb ik chat GPT nog gevraagd voor een oplossing waarbij hij mij deze code gaf:
+Finally I asked chat GPT for another solution where he gave me this code:
 
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last.png" width="300" align="top">
 
 <br> <br>
 
-Hoewel dit aardige overzichtelijke code was, wist ik helaas niet hoe ik deze kon combineren met de code die bij de colorpicker en slider hoorden.
+While this was nice clear code, unfortunately I didn't know how to combine it with the code that went with the colorpicker and slider.
 
 
 <br> <br>
 
-## Bronnen:
+## Sources:
  
-Een lijstje van bronnen die ik gebruikt heb:
+A list of sources I used:
 
 * [https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
