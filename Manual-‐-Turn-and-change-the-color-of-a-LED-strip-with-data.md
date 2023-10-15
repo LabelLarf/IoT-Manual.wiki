@@ -110,13 +110,22 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
  
 Nu het dashboard klaar staat met de goede blocks, gaan we het dashboard koppelen met de ESP board en de ledstrip. 
 
-* Ga in Arduino naar File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel en maak een nieuw example aan.
-* Ga in de Arduino naar het tabje in de example naar ‘config.h’en plak je Adafruit IO username en Key erin bij IO_USERNAME en IO_KEY.
-* Doe hetzelfde met je wifi netwerk + wachtwoord in WIFI_SSID + WIFI_PASS.
-* Ga terug naar het vorige tabje: adafruit_14_Neopixel.ino en verander #define PIXEL_PIN 5 aan naar #define PIXEL_PIN D5.
+* Ga in Arduino naar File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel en maak een nieuw example aan. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/13.png" width="300">
+<br> <br>
 
+* Ga in de Arduino naar het tabje in de example naar ‘config.h’en plak je Adafruit IO username en Key erin bij IO_USERNAME en IO_KEY. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/14.png" width="300">
+<br> <br>
 
-(Screenshots)
+* Doe hetzelfde met je wifi netwerk + wachtwoord in WIFI_SSID + WIFI_PASS. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/15.png" width="300">
+<br> <br> 
+
+* Ga terug naar het vorige tabje: adafruit_14_Neopixel.ino en verander #define PIXEL_PIN 5 aan naar #define PIXEL_PIN D5. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/16.png" width="300">
+<br> <br>
+
 
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
