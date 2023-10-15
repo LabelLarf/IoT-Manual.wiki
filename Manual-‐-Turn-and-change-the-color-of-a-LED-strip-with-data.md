@@ -106,48 +106,48 @@ Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p
 
 <br> <br>
 
-## Stap 5: Adafruit dashboard koppelen met de ESP board en Ledstrip
+## Step 5: Connect the Adafruit dashboard with the ESP board and led strip
  
-Nu het dashboard klaar staat met de goede blocks, gaan we het dashboard koppelen met de ESP board en de ledstrip. 
+Now that the dashboard is ready with the proper blocks, we are going to pair the dashboard with the ESP board and the LED strip. 
 
-* Ga in Arduino naar File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel en maak een nieuw example aan. <br>
+* In Arduino, go to File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel and create a new example. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/13.png" width="300">
 <br> <br>
 
-* Ga in de Arduino naar het tabje in de example naar ‘config.h’en plak je Adafruit IO username en Key erin bij IO_USERNAME en IO_KEY. <br>
+* In the Arduino, go to the tab in the example to 'config.h'and paste in your Adafruit IO username and Key at IO_USERNAME and IO_KEY. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/14.png" width="300">
 <br> <br>
 
-* Doe hetzelfde met je wifi netwerk + wachtwoord in WIFI_SSID + WIFI_PASS. <br>
+* Do the same with your wifi network + password in WIFI_SSID + WIFI_PASS. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/15.png" width="300">
 <br> <br> 
 
-* Ga terug naar het vorige tabje: adafruit_14_Neopixel.ino en verander #define PIXEL_PIN 5 aan naar #define PIXEL_PIN D5. <br>
+* Go back to the previous tab: adafruit_14_Neopixel.ino and change #define PIXEL_PIN 5 to #define PIXEL_PIN D5. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/16.png" width="300">
 <br> <br>
 
 
-Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source Information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 
 
 <br> <br>
 
-## Stap 6: Ledstrip kleur veranderen met colorpicker.
+## Step 6: LED strip color change with colorpicker.
  
-Nu de board succesvol gekoppeld is met je computer, gaan we checken of deze ook succesvol gekoppeld is en gaan we de ledstrip kleur veranderen. 
+Now that the board is successfully paired with your computer, we are going to check if it is also successfully paired and change the ledstrip color. 
 
-* Verbind jouw ledstrip met de computer doormiddel van de board en upload je code. (Zorg ervoor dat je de juiste board en port geselecteerd hebt.) <br>
+* Connect your ledstrip to the computer through the board and upload your code. (Make sure you have selected the right board and port). <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/17.jpg" width="300">
 <br> <br>
-* Als deze helemaal geupload is, ga je naar je serial monitor (rechts bovenin) en zet je deze op 115200 baud (Dit kan je in de dropdown links selecteren). <br>
+* Once it is completely uploaded, go to your serial monitor (top right) and set it to 115200 baud (You can select this in the dropdown on the left). <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/18.jpg" width="300">
 <br> <br>
-* Als alles goed verlopen is verspringt de ledstrip naar de kleur die je gekozen had op de Adafruit.IO wesite.
+* If all went well, the LED strip jumps to the color you had chosen on the Adafruit.IO wesite.
 
 <br> <br>
-Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 
