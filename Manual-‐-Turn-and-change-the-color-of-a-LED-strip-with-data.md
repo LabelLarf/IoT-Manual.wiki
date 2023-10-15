@@ -30,7 +30,7 @@ Before you can begin, it is important that you have installed the Library from A
 
 <br> <br>
 
-Source information:[See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 
@@ -49,58 +49,58 @@ Now you are going to create an account through adafruit.com so you can start con
 
 <br> <br>
 
-Source information:[See here] (https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 <br> <br>
 
-## Stap 3: Dashboard en de colorpicker
+## Step 3: Dashboard and the color picker
  
-Nu je een account hebt aangemaakt, gaan we het dashboard klaarzetten om jouw data naar de ledstrip te kunnen sturen. 
+Now that you have created an account, we are going to set up the dashboard to be able to send your data to the ledstrip. 
 
-* Klik op de pagina de gele sleutel aan en kopieer je username en key en bewaar deze ergens voor later (in je notities bevoorbeeld). <br>
+* Click the yellow key on the page and copy your username and key and save it somewhere for later (in your notes for example). <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/5.jpg" width="300">
 <br> <br>
-* Maak vervolgens een dashboard aan, onder kopje dashboard en klik 'nieuw dashboard aanmaken.'Geef het een naam en een discriptie. Sla deze vervolgens op. <br>
+* Then create a dashboard, under heading dashboard and click 'create new dashboard.'Give it a name and a discription. Then save it. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/6.jpg" width="300">
 <br> <br>
-* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje) <br>
+* Click on the dashboard and create a new block. (This is the cog) <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300">
 <br> <br>
-* Kies uit de lijst de colorpicker en maak een nieuwe feed aan die je 'Color' noemt.
-* Sla dit op en selecteer de Color feed en klik op Next Step. <br>
+* From the list, select the colorpicker and create a new feed that you call "Color.
+* Save this and select the Color feed and click Next Step. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/8.jpg" width="300">
 <br> <br>
-* Geef het block een leuke optionele titel en creeer het blok. <br>
+* Give the block a nice optional title and create the block. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/9.png" width="300">
 <br> <br>
-* Klik vervolgens in het dashboard op de color picker om hiervan de kleur aan te passen en sla deze op. <br>
+* Then in the dashboard, click on the color picker to adjust the color of this and save it. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/10.png" width="300">
 
 <br> <br>
 
-Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 <br> <br>
 
-## Stap 4: Slider block + Line gauge block aanmaken.
+## Step 4: Create slider block + Line gauge block.
  
-Nu we de colorpicker hebben aangemaakt, maken we nog 2 blokken aan in het dashboard. Dit zijn de slider block, om de data (percentages) aan te sturen en een line gauge block. De line gauge is niet verplicht om te gebruiken, maar paste perfect voor mijn project om beter visueel te zien hoe hoog/laag dit percentage eigenlijk is in het dashboard.
+Now that we have created the colorpicker, we will create 2 more blocks in the dashboard. These are the slider block, to control the data (percentages) and a line gauge block. The line gauge is not mandatory to use, but fit perfectly for my project to better visually see how high/low this percentage actually is in the dashboard.
 
-* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
+* Click on the dashboard and create a new block. (This is the cog)
 
-* Kies uit de lijst de slider en ga naar next step.
-* Selecteer de Color feed en klik nogmaals op Next Step.
-* Geef het block een leuke optionele titel en kies hoe groot jij de stappen wilt laten zijn. Ik koos voor 33,33, aangezien ik 3 verschillende states (slecht, middel, goed) wil laten zien. Maak vervolgens het blok aan. <br>
+* From the list, select the slider and go to next step.
+* Select the Color feed and click Next Step again.
+* Give the block a nice optional title and choose how big you want the steps to be. I chose 33.33 since I want to show 3 different states (bad, medium, good). Next, create the block. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/11.png" width="300">
 <br> <br>
 
-* Maak nogmaals een nieuw blok aan, maar deze keer voor de line gauge als je deze wilt gebruiken. Kies ook hier welke data (getalen/percentages) je wilt gebruiken. Ik koos ook 3 kleuren voor mijn states, zodat ik visueel in het dashboard snel kon zien welke kleur mijn ledstrip zou moeten worden als hij een bepaald percentage zou hebben. <br>
+* Again, create a new block, but this time for the line gauge if you want to use it. Again, choose what data (numbers/percentages) you want to use. I also chose 3 colors for my states, so I could quickly see visually in the dashboard what color my LED strip should be if it had a certain percentage. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/12.png" width="300">
 <br> <br>
 
-Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
+Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
 
 
