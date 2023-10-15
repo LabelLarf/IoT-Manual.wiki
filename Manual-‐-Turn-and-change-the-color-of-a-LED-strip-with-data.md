@@ -95,13 +95,12 @@ Nu we de colorpicker hebben aangemaakt, maken we nog 2 blokken aan in het dashbo
 * Kies uit de lijst de slider en ga naar next step.
 * Selecteer de Color feed en klik nogmaals op Next Step.
 * Geef het block een leuke optionele titel en kies hoe groot jij de stappen wilt laten zijn. Ik koos voor 33,33, aangezien ik 3 verschillende states (slecht, middel, goed) wil laten zien. Maak vervolgens het blok aan. <br>
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/11.png" width="300">
 <br> <br>
 
-* Maak nogmaals een nieuw blok aan, maar deze keer voor de line gauge als je deze wilt gebruiken. Kies ook hier welke data (getalen/percentages) je wilt gebruiken. Ik koos ook 3 kleuren voor mijn states, zodat ik visueel in het dashboard snel kon zien welke kleur mijn ledstrip zou moeten worden als hij een bepaald percentage zou hebben.
-
-
-(Screenshots)
+* Maak nogmaals een nieuw blok aan, maar deze keer voor de line gauge als je deze wilt gebruiken. Kies ook hier welke data (getalen/percentages) je wilt gebruiken. Ik koos ook 3 kleuren voor mijn states, zodat ik visueel in het dashboard snel kon zien welke kleur mijn ledstrip zou moeten worden als hij een bepaald percentage zou hebben. <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/12.png" width="300">
+<br> <br>
 
 Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit)
 
