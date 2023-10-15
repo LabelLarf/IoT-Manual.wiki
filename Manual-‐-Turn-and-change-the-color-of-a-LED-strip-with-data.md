@@ -88,9 +88,7 @@ Bron informatie: [Zie hier](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u
  
 Nu we de colorpicker hebben aangemaakt, maken we nog 2 blokken aan in het dashboard. Dit zijn de slider block, om de data (percentages) aan te sturen en een line gauge block. De line gauge is niet verplicht om te gebruiken, maar paste perfect voor mijn project om beter visueel te zien hoe hoog/laag dit percentage eigenlijk is in het dashboard.
 
-* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje) <br>
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300">
-<br> <br>
+* Klik op het dashboard en maak een nieuw blok aan. (Dit is het tandwieltje)
 
 * Kies uit de lijst de slider en ga naar next step.
 * Selecteer de Color feed en klik nogmaals op Next Step.
