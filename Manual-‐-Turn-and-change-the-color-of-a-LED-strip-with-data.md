@@ -17,7 +17,7 @@ This manual describes how you can adjust your LED strip color through incoming d
 
 <br> <br>
 
-## Stap 1: ESP8266 board aansluiten en libraries installeren
+## Stap 1: Connecting ESP8266 board and installing libraries
  
 Before you can begin, it is important that you have installed the Library from Adafruit IO into your Arduino application on your computer. In addition, make sure your board is properly connected and your LED strip is linked to your board.
 
