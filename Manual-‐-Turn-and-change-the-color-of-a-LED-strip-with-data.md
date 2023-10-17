@@ -243,8 +243,6 @@ In this example, we listen for characters ('R', 'G', 'B') from the serial monito
 ```
 
 
-<br> <br>
-
 While this was nice clear code, unfortunately I didn't know how to combine it with the code that went with the colorpicker and slider.
 
 
