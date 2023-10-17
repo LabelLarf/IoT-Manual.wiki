@@ -192,9 +192,8 @@ Also, I could not find any suitable information on the internet to work around t
 
 Finally I asked chat GPT for another solution where he gave me this code:
 
-<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last.png" width="300" align="top">
 
-'''
+```
 #include <Adafruit_NeoPixel.h>
 
 #define LED_PIN 6        // Define the pin where your LED strip is connected
@@ -241,14 +240,7 @@ void changeColor(char color) {
 }
 In this example, we listen for characters ('R', 'G', 'B') from the serial monitor and change the LED strip color accordingly (red, green, or blue) based on the received character. Make sure to tailor this to your specific LED strip and color control needs.
 
-
-
-
-
-
-'''
-
-
+```
 
 
 <br> <br>
