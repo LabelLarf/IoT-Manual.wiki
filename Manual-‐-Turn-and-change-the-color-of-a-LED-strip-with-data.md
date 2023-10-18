@@ -48,7 +48,8 @@ Source information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p
 Now you are going to create an account through adafruit.com so you can start controlling your LED strip.
 
 * Go to [adafruit.com](https://io.adafruit.com/) and create a free account.
-* Once it is created go to https://io.adafruit.com/jouw-username/overview. Don't forget to enter your own username in the link! (This was not clear to me, if it can't be found, go into google and search Adafruit overview. That will take you to the right page).
+* Once it is created go to https://io.adafruit.com/jouw-username/overview. Don't forget to enter your own username in the link! 
+- (This was not clear to me, if it can't be found, go into google and search Adafruit overview. That will take you to the right page).
 
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/3.png" width="300" align="top">
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/4.png" width="300" align="top">
@@ -73,7 +74,7 @@ Now that you have created an account, we are going to set up the dashboard to be
 * Click on the dashboard and create a new block. (This is the cog) <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/7.jpg" width="300">
 <br> <br>
-* From the list, select the colorpicker and create a new feed that you call "Color.
+* From the list, select the colorpicker and create a new feed that you call "Color".
 * Save this and select the Color feed and click Next Step. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/8.jpg" width="300">
 <br> <br>
@@ -144,7 +145,8 @@ Source Information: [See here](https://docs.google.com/document/d/14jhaxaJUhuu0p
  
 Now that the board is successfully paired with your computer, we are going to check if it is also successfully paired and change the ledstrip color. 
 
-* Connect your ledstrip to the computer through the board and upload your code. (Make sure you have selected the right board and port). <br>
+* Connect your ledstrip to the computer through the board and upload your code. 
+- (Make sure you have selected the right board and port). <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/17.jpg" width="300">
 <br> <br>
 * Once it is completely uploaded, go to your serial monitor (top right) and set it to 115200 baud (You can select this in the dropdown on the left). <br>
