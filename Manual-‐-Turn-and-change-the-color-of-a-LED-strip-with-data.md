@@ -343,7 +343,9 @@ Here is a error I got: <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/errorcode2.png" width="500">
 
 <br><br>
-Thank you for reading this manual! :D
+Was it challenging for me to try and make this work? Absolutely. The start of the manual is relatively easy and simpel to understand, of course there were some moments that I couldn’t find something on the spot, but it went relatively smooth. The problems started to occur when I tried to make 3 different states with the colorpicker and from that moment it was really changeling and ultimately failed in making it work. I tried to look more into it and try to understand the errors that I made in the code, but it didn't work. But it was also fun to look how I could make it work and what the next step could be. I think I got close, but not close enough unfortunately. 
+
+Thank you for reading this manual and I hope you have a little more luck and knowledge then I have! :D
 
 <br> <br>
 
