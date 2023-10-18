@@ -251,7 +251,7 @@ In this example, we listen for characters ('R', 'G', 'B') from the serial monito
 ```
 
 
-While this was nice clear code, unfortunately I didn't know how to combine it with the code that went with the colorpicker and slider. So I asked Chat-GPT again and got this code, after I typed it more detailed with the board I used and that I wanted to use the Adafruit website, I got this code:
+While this was nice clear code, unfortunately I tried but coudn’t combine it with the code that went with the colorpicker and slider. Then I asked Chat-GPT again for some code and tried again and this went on for two more tries. Then I asked Chat-GPT again and got this code, after I typed it more detailed with the board I used and that I wanted to use the Adafruit website, I got this code:
 
 ```
 #include <Adafruit_MQTT.h>
