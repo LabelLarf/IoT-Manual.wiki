@@ -249,7 +249,89 @@ In this example, we listen for characters ('R', 'G', 'B') from the serial monito
 ```
 
 
-While this was nice clear code, unfortunately I didn't know how to combine it with the code that went with the colorpicker and slider.
+While this was nice clear code, unfortunately I didn't know how to combine it with the code that went with the colorpicker and slider. So I asked Chat-GPT again and got this code, after I typed it more detailed with the board I used and that I wanted to use the Adafruit website, I got this code:
+
+```
+#include <Adafruit_MQTT.h>
+#include <Adafruit_MQTT_Client.h>
+#include <Adafruit_IO_Client.h>
+#include <Adafruit_NeoPixel.h>
+
+#define LED_PIN 6        // Define the pin where your LED strip is connected
+#define LED_COUNT 10     // Define the number of LEDs in your strip
+
+// Define your Adafruit IO credentials and feed details
+#define AIO_USERNAME    "your_username"
+#define AIO_KEY         "your_AIO_key"
+#define PERCENTAGE_FEED "percentage-feed"
+
+Adafruit_NeoPixel strip = Adafruit_NeoPixel(LED_COUNT, LED_PIN, NEO_GRB + NEO_KHZ800);
+
+WiFiClient client;
+Adafruit_MQTT_Client mqtt(&client, "io.adafruit.com", 1883, AIO_USERNAME, AIO_KEY);
+
+Adafruit_MQTT_Subscribe percentageFeed = Adafruit_MQTT_Subscribe(AIO_USERNAME "/" PERCENTAGE_FEED);
+
+void setup() {
+  strip.begin();
+  strip.show();  // Initialize all pixels to 'off'
+
+  Serial.begin(115200);
+  delay(10);
+
+  // Connect to Wi-Fi and Adafruit IO
+  connectToWiFi();
+}
+
+void loop() {
+  // Connect to Adafruit IO if not connected
+  if (!mqtt.connected()) {
+    connectToAdafruitIO();
+  }
+
+  // Adafruit MQTT loop
+  mqtt.processPackets(10000);
+  mqtt.ping();
+
+  // Check for new percentage data
+  while (percentageFeed.available()) {
+    int percentage = percentageFeed.readLastValue().toInt();
+    changeColor(percentage);
+  }
+}
+
+void connectToWiFi() {
+  // Connect to Wi-Fi here
+}
+
+void connectToAdafruitIO() {
+  // Connect to Adafruit IO here
+}
+
+void changeColor(int percentage) {
+  // Define color ranges and corresponding colors
+  int greenThreshold = 33;
+  int blueThreshold = 66;
+
+  int red = 0, green = 0, blue = 0;
+
+  // Map percentage to color based on defined thresholds
+  if (percentage <= greenThreshold) {
+    green = 255;
+  } else if (percentage <= blueThreshold) {
+    blue = 255;
+  } else {
+    red = 255;
+  }
+
+  // Set the LED strip color
+  for (int i = 0; i < strip.numPixels(); i++) {
+    strip.setPixelColor(i, strip.Color(red, green, blue));
+  }
+  strip.show();  // Update the LED strip
+}
+
+```
 
 
 <br> <br>
