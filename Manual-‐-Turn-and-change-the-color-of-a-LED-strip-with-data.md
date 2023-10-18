@@ -190,11 +190,11 @@ Source information: I could not find a suitable solution on the Internet to solv
 
 ## Conclusion and ERRORS I ran into.
  
-I didn't run into errors caused by code or hardware, but more of a thinking problem. I did not manage to link the colorpicker with the slider on the Adafruit website. <br>
+I didn't run into errors caused by code or hardware, but more of a thinking problem. I did not manage to link the colorpicker with the slider on the Adafruit website and don't even know if that's possible. <br>
 <img src="https://github.com/LabelLarf/IoT-Manual/blob/main/last-2.png" width="300">
 <br> <br>
 
-Also, I could not find any suitable information on the internet to work around this. I had even looked up other sources to do this without adafruit, but these were very technical, which I don't know much about.
+Also, I could not find any suitable information on the internet to work around this. I had even looked up other sources to do this without adafruit, but these were very technical, which I don't know much about and wasn't even sure if it was the right information or not to make it work.
 
 Finally I asked chat GPT for another solution where he gave me this code:
 
