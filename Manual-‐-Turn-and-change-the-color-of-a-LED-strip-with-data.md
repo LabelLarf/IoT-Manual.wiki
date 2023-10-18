@@ -1,3 +1,5 @@
+Manual by: Larissa van Rijn
+
 This manual describes how you can adjust your LED strip color through incoming data (numbers/percentages). You are going to do this with the help of Adafruit IO.
 
 I use the manual for my IoT KittyFresh litter box part where by using data (percentages) I convert it into 3 colors through a led strip. This is to boost the display of the litter box which has the states: clean (green), slightly dirty (orange) and dirty (red). 
