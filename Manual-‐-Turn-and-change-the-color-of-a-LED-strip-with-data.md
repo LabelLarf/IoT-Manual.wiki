@@ -9,7 +9,7 @@ I use the manual for my IoT KittyFresh litter box part where by using data (perc
 <br> <br>
 
 
-## Supplies:
+## Supplies of what you need for this project:
 **Hardware:**
 * LED strip
 * USB cable
