@@ -333,6 +333,15 @@ void changeColor(int percentage) {
 
 ```
 
+When I tried to make it work however, when I inserted all the Adafruit information and compiled my code, I got a bunch of errors where I couldn't make sense of. I tried to remove and change some code lines, but that didn't matter. I think I could have made this work, if I had a little more knowledge of the code and a nice manual to help me with it :).
+
+Here is a error I got: <br>
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/errorcode.png" width="500">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/errorcode1.png" width="500">
+<img src="https://github.com/LabelLarf/IoT-Manual/blob/main/errorcode2.png" width="500">
+
+<br><br>
+Thank you for reading this manual! :D
 
 <br> <br>
 
